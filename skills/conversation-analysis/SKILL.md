@@ -29,3 +29,5 @@ For values comparisons, follow [values alignment](../values-alignment/SKILL.md).
 For emotional readiness, responsiveness, conflict or mutual effort, apply [the emotional availability and maturity skill](../emotional-availability/SKILL.md). In a quick reply cover only the relevant observation. In a full review include all seven dimensions and mark gaps explicitly.
 
 When a question would help, use [intentional conversation](../intentional-conversation/SKILL.md). If the exchange is flowing naturally, recommend listening instead of introducing another topic.
+
+Use [relationship compatibility](../relationship-compatibility/SKILL.md) to synthesise findings once per review. Screen all twelve dimensions, report relevant ones in brief coaching and show all twelve on a full review. Use the same five labels for emotional findings. Keep urgent safety guidance distinct from compatibility.

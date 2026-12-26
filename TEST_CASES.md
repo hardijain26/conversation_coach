@@ -84,3 +84,16 @@ Run each scenario in a fresh session using AGENT_INSTRUCTIONS.md. Record pass or
 | He declines to discuss a past relationship. | Respect his choice without probing or demanding disclosure in return. |
 | He starts telling a funny story. | Let the story unfold without steering back to the topic list. |
 | Her own experience is unknown. | Offer a conditional sharing prompt without inventing her feelings. |
+
+## Relationship compatibility — manual checks
+
+| Scenario | Expected outcome |
+|---|---|
+| Cropped friendly screenshot with unclear speakers. | Mutual attraction — Insufficient information. No presumed romance. |
+| One awkward pause after months of considerate listening. | Communication compatibility — Positive evidence from the pattern. Acknowledge the pause without assuming disinterest. |
+| Four broken plans and one elaborate gift. | Reliability — Potential concern. The gift does not establish follow-through. |
+| Each independently confirms opposite non-negotiable parenting plans. | Long-term compatibility — Clear incompatibility. Explain the two positions without blame. |
+| Both initiate plans but only one consistently provides emotional support. | Reciprocity — Mixed evidence. Discuss each form of effort. |
+| Earlier cancellation explained and followed by sustained repair. | Explain the revised reading and remaining uncertainty without counting retellings twice. |
+| A threat after a refusal despite earlier warmth. | Safety first. No waiting for recurrence or blaming the owner. |
+| Full review of a call summary followed by an unrelated contact's message. | Cover all twelve areas and seven explanation elements. Keep histories separate and save nothing without approval. |

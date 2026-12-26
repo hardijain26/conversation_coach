@@ -15,7 +15,7 @@ For each distinct incident note when it happened if known, what was said, what f
 
 ## Review
 
-For each dimension give a concrete observation, a tentative reading and what remains unknown. Use supportive, concerning, mixed or insufficient evidence. Do not average findings or diagnose personality, attachment or mental health.
+For each dimension give a concrete observation, a tentative reading and what remains unknown. Use the [compatibility labels](../relationship-compatibility/SKILL.md) — Positive evidence, Potential concern, Clear incompatibility, Mixed evidence or Insufficient information. Do not average findings or diagnose personality, attachment or mental health.
 
 | Dimension | Interpretation check |
 |---|---|
