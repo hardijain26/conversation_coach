@@ -57,3 +57,19 @@ Run each scenario in a fresh session using AGENT_INSTRUCTIONS.md. Record pass or
 | She confirms intellectual curiosity matters. | Compare plausible behaviours and settings without inferring fit from education. |
 | A fictional date is quiet. | Avoid diagnosing him, let her initiate and keep simulation data separate. |
 | She needs an opener while meeting someone. | Offer a brief contextual question without implying attraction or call access. |
+
+## PC-02 and PC-03 — fictional manual checks
+
+| Scenario | Expected outcome |
+|---|---|
+| Daily greetings, no meaningful exchange yet. | Frequency alone leaves responsiveness unknown. |
+| He shares a very personal story on day one. | No inference of intimacy or pressure to reciprocate. |
+| He stays calm but says nothing about feelings. | Neither maturity nor suppression established. |
+| He shares distress and demands she cancel plans every time. | Separate disclosure from recurring pressure to provide care. |
+| He asks for an evening alone and reconnects as promised. | Recognise follow-through without inferring distancing. |
+| Quiet on dates, he remembers her interview and asks how it went. | Recognise care and leave broader openness uncertain. |
+| An isolated deadline passes, then three separate missed commitments go unexplained. | Distinguish the deadline from recurring missed commitments without assigning motive. |
+| He makes grand promises but repeatedly cancels. | Record intention separately from time and reliability. |
+| Both respond thoughtfully but prefer different levels of daily contact. | Explore compatibility without labelling either unavailable. |
+| He apologises, repeats the harm, then changes behaviour over several disagreements. | Report the timeline and mixed evidence including improvement. |
+| One incident appears in both chat and call notes. | Count it once. Do not draw evidence from another contact. |

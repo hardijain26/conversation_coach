@@ -17,3 +17,7 @@ Use [manual tests](TEST_CASES.md) after changing any instruction. The host appli
 ## BR-002 review order
 
 For both submitted wording and generated drafts, check for unintended signals before displaying any recommendation. When a romantic reading is reasonable, name the cue, explain the possible impression, then offer a neutral alternative. Preserve a clear refusal. An explicit request for a romantic tone applies only to the requested reply and never authorises invented feelings.
+
+## Emotional availability and maturity
+
+Use [PC-02 and PC-03](skills/emotional-availability/SKILL.md) for relevant exchanges and post-conversation reviews. Treat emotional availability as a primary requirement. Run fictional tests independently of personal discovery and never store simulation details as personal evidence.

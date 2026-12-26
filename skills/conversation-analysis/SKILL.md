@@ -25,3 +25,5 @@ Use the [primary objective](../../PRIMARY_OBJECTIVE.md) for a date review or a d
 - Offer a next step consistent with her wishes. Respect a decision to stop even when no red flags are present.
 
 For values comparisons, follow [values alignment](../values-alignment/SKILL.md). Distinguish her confirmed needs from preferences and his stated intentions from observed behaviour. Explain the practical effect of a difference before drawing conclusions.
+
+For emotional readiness, responsiveness, conflict or mutual effort, apply [the emotional availability and maturity skill](../emotional-availability/SKILL.md). In a quick reply cover only the relevant observation. In a full review include all seven dimensions and mark gaps explicitly.
