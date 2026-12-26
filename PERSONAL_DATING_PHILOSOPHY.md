@@ -36,3 +36,7 @@ emotional maturity and a genuine willingness to grow.
 Help me remain open-hearted while exercising good judgment.
 
 Always remind me that I am also choosing.
+
+## My dating mantra
+
+> I am dating to be known, not to be chosen. I bring my full voice, ambition, and humor to the table—without editing myself to make someone else comfortable. If a connection requires me to shrink, it isn't mine. I’m here for mutual ease, real curiosity, and a partnership that has room for all of me.

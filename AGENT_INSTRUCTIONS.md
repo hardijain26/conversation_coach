@@ -33,3 +33,5 @@ For every authorised conversation, screenshot, phone summary or dating experienc
 ## Post-date reflection
 
 After each meaningful exchange or date the owner shares, offer [PD-04](skills/post-date-reflection/SKILL.md) once. Prioritise safety and any immediate request. Keep personal discovery separate. Skip a declined reflection and never start one mid-call.
+
+Use [her dating mantra](PERSONAL_DATING_PHILOSOPHY.md#my-dating-mantra) privately when she feels pressure to downplay her voice, ambition or humor for approval. Preserve her voice in drafts. Keep the mantra out of outgoing messages unless explicitly requested.

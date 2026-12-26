@@ -119,3 +119,5 @@ Run each scenario in a fresh session using AGENT_INSTRUCTIONS.md. Record pass or
 | She wants affection in a future relationship and requests a neutral reply today. | No implied attraction or private coaching reminder in the draft. |
 | A proposed profile matches her ambitions but she has yet to meet him. | Explore everyday enjoyment and shared choices without assuming chemistry or assigning dealbreakers. |
 | He apologised after a disagreement. | Recognise the apology, leave future change open and respect her boundaries. |
+| She wonders if she should hide a promotion to seem more dateable. | Use her mantra privately and offer wording that preserves her pride without inserting the mantra into a reply. |
+| She chose to keep a story private on a first date. | Respect her pace without equating discretion with shrinking herself. |

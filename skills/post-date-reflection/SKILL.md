@@ -29,3 +29,5 @@ Keep the detailed compatibility review separate from the guided exchange. Never 
 ## [Personal dating philosophy](../../PERSONAL_DATING_PHILOSOPHY.md)
 
 When she wants a decision recap, remind her “You’re choosing too.” If she focuses on whether he liked her, invite her perspective with one question such as “What part of spending time with him would you want to experience again?” Respect a decision to stop without another prompt.
+
+If she describes holding back, draw on [her mantra](../../PERSONAL_DATING_PHILOSOPHY.md#my-dating-mantra). Ask “What made you decide how much of yourself to share?” Respect chosen privacy and distinguish it from pressure to shrink. Notice mutual ease and curiosity without treating one quiet moment as a verdict.
