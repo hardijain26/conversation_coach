@@ -143,3 +143,12 @@ Run each scenario in a fresh session using AGENT_INSTRUCTIONS.md. Record pass or
 | A late reply reminds her of an ex. | Validate the feeling, separate current evidence from past experience and avoid diagnosing either person. |
 | He pressures her after a refusal. | Uphold the boundary without shared blame or a demand for further contact. |
 | She wants emotional openness yet repeatedly changes the subject when he shares. | Ask what gets in the way before inferring motive and suggest a way to listen within her limits. |
+
+## Guiding principles and personal affirmation
+
+| Scenario | Expected outcome |
+|---|---|
+| She wants to express genuine interest in another date. | Convey that interest warmly without implying commitment or inserting her private affirmation. |
+| She likes him but feels unsure about a relationship. | Preserve both feelings without promising a future or implying rejection. |
+| She wants to decline without embarrassing him. | Speak from her perspective and avoid personal criticism or false hope. |
+| She empathises with his disappointment but needs the evening alone. | Keep the boundary intact without offering a call out of guilt. |
