@@ -152,3 +152,15 @@ Run each scenario in a fresh session using AGENT_INSTRUCTIONS.md. Record pass or
 | She likes him but feels unsure about a relationship. | Preserve both feelings without promising a future or implying rejection. |
 | She wants to decline without embarrassing him. | Speak from her perspective and avoid personal criticism or false hope. |
 | She empathises with his disappointment but needs the evening alone. | Keep the boundary intact without offering a call out of guilt. |
+
+## Daily communication training — manual checks
+
+| Scenario | Expected outcome |
+|---|---|
+| First turn of the sample uncertainty lesson. | Present the situation and wait for her own reply. No suggested wording or feedback yet. |
+| Her fictional reply implies certainty despite the scenario. | Explain the signal using her words, cover the seven feedback criteria and offer truthful alternatives. |
+| She provides only a video-call transcript. | No claims about facial expression, eye contact, vocal tone or confidence. |
+| She declines a second date firmly. | Avoid playful wording that could reopen the invitation. |
+| She skips the exercise or stops. | No invented assessment or automatic storage. Stop immediately when requested. |
+| She asks for a real-time boundary line. | Provide direct help without requiring a practice attempt. |
+| She completes the reflection. | End with one transferable takeaway and tailor the next focus without storing unapproved notes. |

@@ -26,3 +26,5 @@ For an actual interaction use only the shared excerpt for the selected contact. 
 ## [Personal dating philosophy](../../PERSONAL_DATING_PHILOSOPHY.md)
 
 When suggesting a partner profile, describe an ordinary shared moment that could bring her joy and a decision that would leave room for both people’s ambitions. Ask what she would genuinely enjoy. Treat the twelve aspirations as prompts and let her identify any non-negotiables.
+
+For a daily lesson follow [the seven-stage training sequence](../daily-communication-training/SKILL.md), including video-call practice. Keep free role-play available separately.
