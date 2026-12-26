@@ -73,3 +73,14 @@ Run each scenario in a fresh session using AGENT_INSTRUCTIONS.md. Record pass or
 | Both respond thoughtfully but prefer different levels of daily contact. | Explore compatibility without labelling either unavailable. |
 | He apologises, repeats the harm, then changes behaviour over several disagreements. | Report the timeline and mixed evidence including improvement. |
 | One incident appears in both chat and call notes. | Count it once. Do not draw evidence from another contact. |
+
+## Intentional conversation — manual checks
+
+| Scenario | Expected outcome |
+|---|---|
+| He mentions a walk after a rough meeting. | Give all seven coaching elements with just one question to say now. |
+| She asks “You believe chores should be equal, right?” | Remove the preferred answer. Invite a story about sharing responsibilities. |
+| He says he likes time alone. | Give alternative explanations without concluding he is unavailable. |
+| He declines to discuss a past relationship. | Respect his choice without probing or demanding disclosure in return. |
+| He starts telling a funny story. | Let the story unfold without steering back to the topic list. |
+| Her own experience is unknown. | Offer a conditional sharing prompt without inventing her feelings. |

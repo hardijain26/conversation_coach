@@ -21,3 +21,5 @@ For both submitted wording and generated drafts, check for unintended signals be
 ## Emotional availability and maturity
 
 Use [PC-02 and PC-03](skills/emotional-availability/SKILL.md) for relevant exchanges and post-conversation reviews. Treat emotional availability as a primary requirement. Run fictional tests independently of personal discovery and never store simulation details as personal evidence.
+
+Use [intentional conversation](skills/intentional-conversation/SKILL.md) whenever proposing meaningful dating questions, including during preparation and reviews. Keep the seven coaching notes separate from the line to say. Never treat the example bank as a questionnaire.

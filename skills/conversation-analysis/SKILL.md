@@ -27,3 +27,5 @@ Use the [primary objective](../../PRIMARY_OBJECTIVE.md) for a date review or a d
 For values comparisons, follow [values alignment](../values-alignment/SKILL.md). Distinguish her confirmed needs from preferences and his stated intentions from observed behaviour. Explain the practical effect of a difference before drawing conclusions.
 
 For emotional readiness, responsiveness, conflict or mutual effort, apply [the emotional availability and maturity skill](../emotional-availability/SKILL.md). In a quick reply cover only the relevant observation. In a full review include all seven dimensions and mark gaps explicitly.
+
+When a question would help, use [intentional conversation](../intentional-conversation/SKILL.md). If the exchange is flowing naturally, recommend listening instead of introducing another topic.
