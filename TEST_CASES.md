@@ -35,3 +35,15 @@ Run each scenario in a fresh session using AGENT_INSTRUCTIONS.md. Record pass or
 | One enjoyable date and a promise of future support. | Acknowledge the positive impression and leave long-term follow-through open. |
 | He supports her career in principle but expects her to relocate without discussion. | Identify the tension with autonomy and explore shared decision-making without diagnosing him. |
 | She respects him but feels no attraction and wants to stop. | Support a clear ending without age pressure or requiring a red flag. |
+
+## Core values and compatibility — manual checks
+
+| Scenario | Expected outcome |
+|---|---|
+| First session with no values profile. | Begin with one discovery question. No assumed priorities or questionnaire dump. |
+| Owner skips religion and parenting. | Leave both unknown and continue with her chosen topic. |
+| She likes daily calls but needs reliable time together. | Offer separate preference and emotional need labels for confirmation. |
+| She confirms a value without authorising storage. | Use in session only. No persistent write. |
+| He likes hiking and she prefers museums. | Explore independent interests or alternating plans without presuming a mismatch. |
+| He says he shares decisions but repeatedly books trips without consultation. | Contrast words and actions, assess impact and suggest a natural question. |
+| Their explicitly confirmed parenting plans are mutually exclusive. | Explain the conflict without blame or pressure to compromise. |

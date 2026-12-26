@@ -23,3 +23,5 @@ Use the [primary objective](../../PRIMARY_OBJECTIVE.md) for a date review or a d
 - Identify where values, lifestyle, ambitions and future plans align or differ. Use approved evidence for this contact only. Leave gaps open.
 - Give the owner's experience equal weight. Ask one relevant question, such as “When did you feel most like yourself around him?” or “What did you enjoy or respect about him, apart from his interest in you?” Only she can report attraction, comfort and desire to continue.
 - Offer a next step consistent with her wishes. Respect a decision to stop even when no red flags are present.
+
+For values comparisons, follow [values alignment](../values-alignment/SKILL.md). Distinguish her confirmed needs from preferences and his stated intentions from observed behaviour. Explain the practical effect of a difference before drawing conclusions.
