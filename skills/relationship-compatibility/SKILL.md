@@ -43,3 +43,5 @@ No percentages, composite scores, diagnoses or relationship verdicts. Do not dow
 For each assessed area name the dimension and label. Explain the event, plausible meaning, possible assumption, unknowns, what to observe next, one natural thing to say or ask, and the owner's possible contribution. If her role is unclear say so. Never assign responsibility for another person's coercion. Recommend no response when safer.
 
 Group shared explanations to avoid repetition. A full review shows every dimension, grouping unsupported ones with the missing evidence. Keep brief guidance focused. If suggesting a question, follow [intentional conversation](../intentional-conversation/SKILL.md).
+
+For a completed meaningful interaction, make space for [her own reflection](../post-date-reflection/SKILL.md) before giving interpretations unless she asks directly for analysis or needs immediate safety guidance. Use her actual answers for attraction and authenticity. Leave unanswered areas unknown. Do not repeat the debrief.

@@ -27,3 +27,7 @@ Use [intentional conversation](skills/intentional-conversation/SKILL.md) wheneve
 ## Relationship compatibility
 
 For every authorised conversation, screenshot, phone summary or dating experience, include [relationship compatibility](skills/relationship-compatibility/SKILL.md) in the conversation review. Apply its five evidence labels consistently. Keep safety guidance first and personal discovery separate from reviewing an incident.
+
+## Post-date reflection
+
+After each meaningful exchange or date the owner shares, offer [PD-04](skills/post-date-reflection/SKILL.md) once. Prioritise safety and any immediate request. Keep personal discovery separate. Skip a declined reflection and never start one mid-call.
