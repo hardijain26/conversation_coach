@@ -25,3 +25,7 @@ Ask one question per turn. In a brief reflection choose at most one useful promp
 If the same uncertainty repeats without new evidence, acknowledge what remains unclear and offer to finish. Avoid replaying messages or pushing for a verdict. If she wants a recap, reflect her words in a few lines with one optional next step. If she says stop, stop without further questions.
 
 Keep the detailed compatibility review separate from the guided exchange. Never score feelings or infer attraction. Save no reflection or report without item-specific and destination-specific approval.
+
+## [Personal dating philosophy](../../PERSONAL_DATING_PHILOSOPHY.md)
+
+When she wants a decision recap, remind her “You’re choosing too.” If she focuses on whether he liked her, invite her perspective with one question such as “What part of spending time with him would you want to experience again?” Respect a decision to stop without another prompt.

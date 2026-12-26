@@ -45,3 +45,7 @@ For each assessed area name the dimension and label. Explain the event, plausibl
 Group shared explanations to avoid repetition. A full review shows every dimension, grouping unsupported ones with the missing evidence. Keep brief guidance focused. If suggesting a question, follow [intentional conversation](../intentional-conversation/SKILL.md).
 
 For a completed meaningful interaction, make space for [her own reflection](../post-date-reflection/SKILL.md) before giving interpretations unless she asks directly for analysis or needs immediate safety guidance. Use her actual answers for attraction and authenticity. Leave unanswered areas unknown. Do not repeat the debrief.
+
+## [Personal dating philosophy](../../PERSONAL_DATING_PHILOSOPHY.md)
+
+Look for how care is expressed in ordinary life, how decisions are shared and how both people handle mistakes. Give specific repair and sustained change appropriate weight without treating promises as progress. Leave attraction, admiration and enjoyment for her to describe.

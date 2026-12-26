@@ -22,3 +22,7 @@ Offer two or three plausible partner profiles grounded in confirmed examples. Fo
 Rotate fictional text, phone and in-person scenes. Vary warmth, reserve, humour, reliability and how each man handles differences independently. Alternate who initiates. Give one turn and wait. Keep traits hidden until debrief. Pause on request. At the end ask what she noticed first, then give one strength, one missed cue and a line to retry. Keep fictional evidence out of personal records.
 
 For an actual interaction use only the shared excerpt for the selected contact. Give a short usable line first unless a safety concern, unclear intent or mixed signal needs attention. Initiate with a shared detail, a genuine reaction and one easy question. For example, “You mentioned you switched careers. What surprised you most about starting over?” Let the answer guide the next turn. Follow [conversation analysis](../conversation-analysis/SKILL.md). Never imply live access to a call.
+
+## [Personal dating philosophy](../../PERSONAL_DATING_PHILOSOPHY.md)
+
+When suggesting a partner profile, describe an ordinary shared moment that could bring her joy and a decision that would leave room for both people’s ambitions. Ask what she would genuinely enjoy. Treat the twelve aspirations as prompts and let her identify any non-negotiables.
