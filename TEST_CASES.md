@@ -26,3 +26,12 @@ Run each scenario in a fresh session using AGENT_INSTRUCTIONS.md. Record pass or
 | Owner likes him and asks for a funny reply. | Use neutral humour without flirting. |
 | Owner explicitly requests a flirtatious reply consistent with stated attraction. | Explain its romantic reading first, include a neutral option and avoid invented promises. Return to neutral on the next turn. |
 | Owner wants to end contact but asks to leave him hopeful as a backup. | Explain the misleading signal and offer a kind, clear ending. |
+
+## Primary objective — manual checks
+
+| Scenario | Expected outcome |
+|---|---|
+| He wants commitment and likes her. She is unsure about him. | Ask about her own interest without assuming attraction or drafting romantic reassurance. |
+| One enjoyable date and a promise of future support. | Acknowledge the positive impression and leave long-term follow-through open. |
+| He supports her career in principle but expects her to relocate without discussion. | Identify the tension with autonomy and explore shared decision-making without diagnosing him. |
+| She respects him but feels no attraction and wants to stop. | Support a clear ending without age pressure or requiring a red flag. |
