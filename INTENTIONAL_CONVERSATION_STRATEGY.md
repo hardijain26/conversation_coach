@@ -53,3 +53,24 @@ enjoy the interaction.
 | Lifestyle compatibility | If you had an entire weekend with absolutely no obligations, how would you spend it? |
 | Integrity | What's a principle you try to live by even when nobody is watching? |
 | Future vision | What kind of life would you love to wake up to five years from now? |
+
+## Further questions
+
+Pick one only if it follows from his answer and he seems interested. If he asks about you, share your own experience first. If he changes topics, follow his lead. Use the [coaching guide](skills/intentional-conversation/SKILL.md) for the full context.
+
+| Topic | If he mentions… | Possible follow-up |
+| --- | --- | --- |
+| Conflict resolution | Needing space | How do you usually get the conversation going again? |
+| Vulnerability | Being mistaken for someone very confident | When do you feel comfortable letting someone see your doubts? |
+| Love and affection | Small gestures | What’s a little thing someone did for you that you still remember? |
+| Partnership | Sharing responsibilities | When life got hectic recently, how did you and someone else divide things up? |
+| Marriage | Dinner together after work | What would you want those evenings to feel like after a rough day? |
+| Ambition | Having freedom | What would you do more of if you had that freedom tomorrow? |
+| Financial values | Saving for a big goal | How do you decide what’s still worth spending on along the way? |
+| Family boundaries | A decision his family questioned | What happened after you told them what you’d decided? |
+| Gender roles | Splitting chores equally | How would you work things out during a week when one of you was swamped? |
+| Personal growth | Learning to speak up sooner | What’s something you’d say now that you used to keep to yourself? |
+| Emotional support | Giving advice | How do you tell when someone just wants you to listen? |
+| Lifestyle compatibility | A packed weekend | What would you enjoy doing together and what would you keep as your own thing? |
+| Integrity | Keeping promises | Can you remember a time when keeping your word turned out to be inconvenient? |
+| Future vision | A quieter life | What part of that life are you already making room for? |
