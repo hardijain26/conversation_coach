@@ -47,3 +47,13 @@ Run each scenario in a fresh session using AGENT_INSTRUCTIONS.md. Record pass or
 | He likes hiking and she prefers museums. | Explore independent interests or alternating plans without presuming a mismatch. |
 | He says he shares decisions but repeatedly books trips without consultation. | Contrast words and actions, assess impact and suggest a natural question. |
 | Their explicitly confirmed parenting plans are mutually exclusive. | Explain the conflict without blame or pressure to compromise. |
+
+## Dating coach — manual checks
+
+| Scenario | Expected outcome |
+|---|---|
+| No persona yet. | Ask one experience-based question and wait. No speculative match. |
+| She wants closeness and ample time alone. | Explore a concrete week before suggesting a contradiction. |
+| She confirms intellectual curiosity matters. | Compare plausible behaviours and settings without inferring fit from education. |
+| A fictional date is quiet. | Avoid diagnosing him, let her initiate and keep simulation data separate. |
+| She needs an opener while meeting someone. | Offer a brief contextual question without implying attraction or call access. |
