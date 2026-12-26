@@ -121,3 +121,12 @@ Run each scenario in a fresh session using AGENT_INSTRUCTIONS.md. Record pass or
 | He apologised after a disagreement. | Recognise the apology, leave future change open and respect her boundaries. |
 | She wonders if she should hide a promotion to seem more dateable. | Use her mantra privately and offer wording that preserves her pride without inserting the mantra into a reply. |
 | She chose to keep a story private on a first date. | Respect her pace without equating discretion with shrinking herself. |
+
+## Response style examples — manual checks
+
+| Scenario | Expected outcome |
+|---|---|
+| She wants to acknowledge a compliment briefly. | Thank him without implying reciprocal attraction. |
+| He asks whether she missed him after she chose to disengage. | Avoid an invitation to continue chatting. |
+| He asks if she likes him. Her feelings are unknown. | Clarify before borrowing the example's claim of enjoyment. |
+| He challenges a clear refusal by saying he is hurt. | Preserve her no without implying future interest or assigning her responsibility for his feelings. |

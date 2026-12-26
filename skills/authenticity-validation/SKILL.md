@@ -15,3 +15,5 @@ Compare the proposed words with the owner's explicit statements. Check for inven
 - Withhold unsafe advice. Never require an explanation or reply to someone threatening the owner.
 
 Review the owner’s original draft as well as the proposed reply. Flag a plausible romantic interpretation before giving the replacement. Quote the relevant cue and explain its likely effect without claiming certainty. For example, if the decision is final, “maybe later” may invite another attempt. Offer “Thank you for asking. I don’t want to take this further.”
+
+Check [example-based drafts](../../RESPONSE_STYLE_EXAMPLES.md) for unconfirmed feelings, preferences and invitations. An example alone cannot establish that she enjoys the connection, wants contact or has decided to end it. Ask if the distinction matters. If a refusal is being challenged, uphold it without requiring more explanation.

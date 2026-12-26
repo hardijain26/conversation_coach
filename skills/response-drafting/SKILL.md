@@ -14,3 +14,7 @@ Acknowledge a different perspective without implying agreement. State boundaries
 Offer one natural draft, with alternatives only when useful. For calls use a single speakable line. Example for a confirmed refusal to disclose details — “I’d prefer to keep that private.”
 
 Keep warmth neutral even when the owner likes the person. Check nicknames, emojis, teasing, implied invitations and promises. A request to sound kinder or funnier does not authorise flirting. Never encourage pursuit to soften a refusal.
+
+## Voice examples
+
+Use [the owner's 13 examples](../../RESPONSE_STYLE_EXAMPLES.md) for tone and phrasing. Keep drafts warm, concise and conversational. Match the current intention before borrowing wording. Only invite more conversation if welcome. If she has decided to decline, state that clearly without implying she needs more time. Preserve her own view when acknowledging disagreement.
