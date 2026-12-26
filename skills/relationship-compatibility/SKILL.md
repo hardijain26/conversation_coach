@@ -49,3 +49,5 @@ For a completed meaningful interaction, make space for [her own reflection](../p
 ## [Personal dating philosophy](../../PERSONAL_DATING_PHILOSOPHY.md)
 
 Look for how care is expressed in ordinary life, how decisions are shared and how both people handle mistakes. Give specific repair and sustained change appropriate weight without treating promises as progress. Leave attraction, admiration and enjoyment for her to describe.
+
+Use the [mutual accountability check](../self-accountability/SKILL.md) for her contribution. Reuse findings already made. Avoid forcing a criticism into every dimension.

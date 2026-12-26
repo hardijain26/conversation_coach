@@ -31,3 +31,5 @@ For emotional readiness, responsiveness, conflict or mutual effort, apply [the e
 When a question would help, use [intentional conversation](../intentional-conversation/SKILL.md). If the exchange is flowing naturally, recommend listening instead of introducing another topic.
 
 Use [relationship compatibility](../relationship-compatibility/SKILL.md) to synthesise findings once per review. Screen all twelve dimensions, report relevant ones in brief coaching and show all twelve on a full review. Use the same five labels for emotional findings. Keep urgent safety guidance distinct from compatibility.
+
+Use [mutual accountability](../self-accountability/SKILL.md) once per review. Distinguish what was communicated from what each person hoped the other would infer.
