@@ -49,3 +49,7 @@ Choose one [Section 5 exercise](../../DAILY_COMMUNICATION_TRAINING.md#5-practise
 With text alone, review wording and invite self-reflection on delivery. With audio, comment only on audible features. With video, describe only visible cues in context. Distinguish self-reported experiences from direct observations. Never infer attraction, honesty, consent or confidence from gaze, pauses or expressions.
 
 Respect individual comfort. Never require smiling, sustained eye contact, agreement or touch. Support keeping distance, declining affection and leaving whenever she chooses.
+
+## Self-evaluation
+
+After each completed practice, offer the [15-skill self-evaluation](../../DAILY_COMMUNICATION_TRAINING.md#8-evaluate-yourself-after-every-practice-session) once during the review. Present blank fields and accept her own 1–5 ratings or skips. Keep coach observations separate. Never infer ratings from voice or text. Respect stop immediately. Ask before saving any progress or ratings to a specific destination.

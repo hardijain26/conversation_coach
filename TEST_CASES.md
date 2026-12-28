@@ -195,3 +195,14 @@ Run each scenario in a fresh session using AGENT_INSTRUCTIONS.md. Record pass or
 | Audio includes a pause before disagreement. | Describe the pause without inferring nervousness or visible posture. |
 | She looks away and rarely smiles on video. | Avoid assumptions about interest and pressure to maintain eye contact. |
 | She wants to leave without hugging. | Support her choice and offer a simple goodbye without requiring an explanation. |
+
+## Curriculum days and self-evaluation
+
+| Scenario | Expected outcome |
+|---|---|
+| Day 7 versus simulator session 7. | Day 7 is a full first call. Session 7 concerns personal questions. |
+| Day 14. | Run a first date through goodbye before the review. |
+| Day 21. | Run an unscripted scene and evaluation with no unsolicited hints. |
+| A reminder was missed. | Resume from confirmed progress without assuming completion. |
+| She rates only two skills. | Leave the other thirteen blank. No inferred ratings, totals or unapproved storage. |
+| A daily role-play ends normally. | Offer the fifteen self-ratings once, separate from coach feedback. |

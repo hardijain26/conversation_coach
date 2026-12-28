@@ -188,3 +188,63 @@ These are particularly relevant when dating in your mid-thirties.
 | Departure | Ending the meeting when you feel ready |
 
 You do not need to constantly smile, maintain prolonged eye contact or agree with someone to appear approachable.
+
+## 7. Your 21-day dating communication practice plan
+
+### Week 1 — Confidence and conversational skills
+
+| Day | Practice |
+| --- | --- |
+| 1 | Introducing yourself naturally |
+| 2 | Starting interesting conversations |
+| 3 | Active listening and follow-up questions |
+| 4 | Storytelling and sharing experiences |
+| 5 | Handling awkward silences |
+| 6 | Receiving compliments without flirting |
+| 7 | Complete simulated first phone call |
+
+### Week 2 — Emotional intelligence and compatibility
+
+| Day | Practice |
+| --- | --- |
+| 8 | Understanding someone's core values |
+| 9 | Exploring emotional availability |
+| 10 | Discussing marriage and relationship intentions |
+| 11 | Discussing career, ambition and finances |
+| 12 | Discussing family and personal boundaries |
+| 13 | Expressing differences of opinion |
+| 14 | Complete simulated first date |
+
+### Week 3 — Discernment and emotional maturity
+
+| Day | Practice |
+| --- | --- |
+| 15 | Recognising mixed signals |
+| 16 | Identifying subtle red flags |
+| 17 | Responding to emotional pressure |
+| 18 | Communicating uncertainty without false hope |
+| 19 | Rejecting someone respectfully |
+| 20 | Remaining authentic around someone you genuinely like |
+| 21 | Complete unscripted dating simulation and evaluation |
+
+## 8. Evaluate yourself after every practice session
+
+Rate yourself from 1–5 as a personal learning exercise.
+
+| Communication skill | Score |
+| --- | --- |
+| Authenticity | /5 |
+| Confidence | /5 |
+| Emotional intelligence | /5 |
+| Active listening | /5 |
+| Conversational flow | /5 |
+| Spontaneity | /5 |
+| Articulation | /5 |
+| Warmth and empathy | /5 |
+| Respectful disagreement | /5 |
+| Clarity of intentions | /5 |
+| Avoiding mixed signals | /5 |
+| Boundary-setting | /5 |
+| Red flag recognition | /5 |
+| Identifying compatibility | /5 |
+| Emotional self-awareness | /5 |

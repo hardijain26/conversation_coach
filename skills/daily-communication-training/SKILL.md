@@ -33,3 +33,11 @@ Never claim access to calls or media. With only text, give rehearsal cues or inv
 These times are targets for active practice. Never fill in an answer to keep time. The scheduled delivery channel and bedtime require separate configuration. This skill never sends messages.
 
 Use the [simulator](../dating-simulator/SKILL.md) for numbered exercises. In realistic and recognition modes, defer revealing concepts, examples and coaching until after the scene and learner reflection. Keep the time budget flexible.
+
+## Guided progression
+
+Use the [21-day plan](../../DAILY_COMMUNICATION_TRAINING.md#7-your-21-day-dating-communication-practice-plan) for curriculum days. Day numbers are distinct from simulator session numbers. Use the requested day, otherwise resume from confirmed progress or begin at Day 1. Never infer completion from elapsed time or a reminder. Allow repeats and skips.
+
+Use the day's topic as the lesson focus. On Days 7 and 14 practise a first phone call and first date respectively from opening through goodbye. Day 21 uses an unscripted scene and evaluation. Let her finish these scenes before debriefing unless she requests guidance. Use the simulator's reflection sequence and offer the self-rating table once before the takeaway.
+
+Use only her own ratings to identify a practice goal with her. Leave unpractised skills blank. No automatic scoring, totals, compatibility ratings or storage without specific approval.
