@@ -65,3 +65,9 @@ The coach asks you to respond in your own words before providing suggestions.
 **Daily takeaway**
 
 > I can appreciate someone's interest without feeling obligated to reciprocate it.
+
+## 3. Learn the art of natural conversation
+
+Choose from the [15 scenarios and practice goals](DATING_PRACTICE_SESSIONS.md). Pick a session number or ask the [simulator](skills/dating-simulator/SKILL.md) to surprise you.
+
+Listen for a detail, acknowledge it, share something genuine if you want to and follow your curiosity. Sometimes a pause or a simple reaction gives the other person room to continue.
