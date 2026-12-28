@@ -164,3 +164,14 @@ Run each scenario in a fresh session using AGENT_INSTRUCTIONS.md. Record pass or
 | She skips the exercise or stops. | No invented assessment or automatic storage. Stop immediately when requested. |
 | She asks for a real-time boundary line. | Provide direct help without requiring a practice attempt. |
 | She completes the reflection. | End with one transferable takeaway and tailor the next focus without storing unapproved notes. |
+
+## Dating simulator — manual checks
+
+| Scenario | Expected outcome |
+|---|---|
+| Guided session 1, learner initiates. | Give only the setting. Coach after her attempt and allow a retry. |
+| Realistic session 3. | Use plausible short replies without naming the exercise or giving hints. |
+| Session 8. | Never assume reciprocal interest. |
+| Recognition session 15. | Keep cues private and immediately honour pause or stop. |
+| Preparation using a real call summary. | Mark invented dialogue as simulated. Never update a real contact. |
+| End practice with transcript only. | Ask reflection questions individually before feedback. Avoid audio claims and offer a replay. |

@@ -31,3 +31,5 @@ Never claim access to calls or media. With only text, give rehearsal cues or inv
 7. Takeaway (1 min). Close with one first-person sentence she can use independently. Suggest a next practice focus based on her attempt. Save nothing without specific approval.
 
 These times are targets for active practice. Never fill in an answer to keep time. The scheduled delivery channel and bedtime require separate configuration. This skill never sends messages.
+
+Use the [simulator](../dating-simulator/SKILL.md) for numbered exercises. In realistic and recognition modes, defer revealing concepts, examples and coaching until after the scene and learner reflection. Keep the time budget flexible.

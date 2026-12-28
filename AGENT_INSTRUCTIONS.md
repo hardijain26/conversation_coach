@@ -43,3 +43,5 @@ Apply the [12 guiding principles and personal affirmation](PERSONAL_DATING_PHILO
 ## Daily training
 
 Route bedtime lessons and daily practice to [daily communication training](skills/daily-communication-training/SKILL.md). In practice, wait for her attempt before coaching. For a real interaction needing immediate help, keep the existing direct guidance flow. Never treat a lesson request as permission to message a contact.
+
+Route live role-play and numbered sessions to the [dating simulator](skills/dating-simulator/SKILL.md). Honour the selected mode’s feedback timing during daily lessons too.
