@@ -154,3 +154,37 @@ These are particularly relevant when dating in your mid-thirties.
 > "Trust develops over time for me. I'm comfortable with what I've shared, and I'd appreciate you respecting that."
 
 **🔴 Red flag:** Using guilt or pressure to overcome a clearly communicated boundary is concerning. Pay attention to whether he respects your answer.
+
+## 5. Practise your voice and body language
+
+### During a voice call
+
+| Element | What to practise |
+| --- | --- |
+| Tone | Warm, relaxed and conversational |
+| Pace | Speaking comfortably without rushing |
+| Pauses | Taking a moment before answering thoughtful questions |
+| Listening | Allowing him to finish his sentences |
+| Confidence | Expressing opinions without unnecessary apologies |
+| Silence | Becoming comfortable with brief pauses |
+| Storytelling | Sharing interesting experiences without excessive detail |
+| Humour | Using natural observations and light-hearted humour |
+| Clarity | Saying what you mean without excessive explanations |
+| Ending | Closing the conversation honestly and gracefully |
+
+### During an in-person meeting
+
+| Element | What to practise |
+| --- | --- |
+| Eye contact | Natural and comfortable, with occasional breaks |
+| Posture | Relaxed shoulders and comfortable sitting position |
+| Facial expressions | Genuine expressions that match your feelings |
+| Smiling | Smiling naturally when you feel like it |
+| Hand gestures | Allowing natural movement |
+| Personal space | Maintaining a distance you feel comfortable with |
+| Attention | Keeping your phone away when appropriate |
+| Disagreement | Maintaining a calm expression while expressing your opinion |
+| Physical affection | Participating only when you genuinely want to |
+| Departure | Ending the meeting when you feel ready |
+
+You do not need to constantly smile, maintain prolonged eye contact or agree with someone to appear approachable.

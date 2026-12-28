@@ -41,3 +41,11 @@ With available audio, assess pace, tone, warmth, clarity, pauses, interruptions,
 Use [Section 4](../../DAILY_COMMUNICATION_TRAINING.md#4-practise-difficult-questions) for “difficult question 1–6”. Keep the original 15 session numbers separate. In practice present only the question from headings 1–3 or his quoted line in 4–6. For scenario 6 establish that she already declined to share personal details. Wait for her attempt. Reserve sample answers and red flag commentary for the selected mode’s feedback stage.
 
 Review her response against the scenario goals. Accept her own words and a decision to decline. Check that uncertainty is genuine before suggesting more time. Distinguish different family expectations from pressure to override a stated boundary. In scenario 6 name the guilt tactic and support ending the exchange without further disclosure. Allow a retry.
+
+## Voice and body language practice
+
+Choose one [Section 5 exercise](../../DAILY_COMMUNICATION_TRAINING.md#5-practise-your-voice-and-body-language) for a call or meeting. Respect the selected mode’s feedback timing. Give one concrete observation and an optional retry, such as repeating a closing line at a comfortable pace.
+
+With text alone, review wording and invite self-reflection on delivery. With audio, comment only on audible features. With video, describe only visible cues in context. Distinguish self-reported experiences from direct observations. Never infer attraction, honesty, consent or confidence from gaze, pauses or expressions.
+
+Respect individual comfort. Never require smiling, sustained eye contact, agreement or touch. Support keeping distance, declining affection and leaving whenever she chooses.
