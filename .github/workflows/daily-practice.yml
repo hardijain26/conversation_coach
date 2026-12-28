@@ -1,0 +1,27 @@
+name: Daily practice reminder
+on:
+  schedule:
+    - cron: '30 16 * * *'
+permissions: {}
+jobs:
+  whatsapp:
+    if: vars.PRACTICE_WHATSAPP_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Send approved reminder
+        env:
+          SID: ${{ secrets.PRACTICE_TWILIO_SID }}
+          TOKEN: ${{ secrets.PRACTICE_TWILIO_TOKEN }}
+          SENDER: ${{ secrets.PRACTICE_FROM }}
+          RECIPIENT: ${{ secrets.PRACTICE_TO }}
+          TEMPLATE: ${{ secrets.PRACTICE_TEMPLATE_SID }}
+        run: |
+          set -euo pipefail
+          [[ "$SID" =~ ^AC[0-9a-fA-F]{32}$ && "$TEMPLATE" =~ ^HX[0-9a-fA-F]{32}$ && -n "$TOKEN" ]]
+          [[ "$SENDER" =~ ^[+][1-9][0-9]{7,14}$ && "$RECIPIENT" =~ ^[+]91[0-9]{10}$ ]]
+          curl --silent --show-error --fail --max-time 30 --output /dev/null \
+            -u "$SID:$TOKEN" "https://api.twilio.com/2010-04-01/Accounts/$SID/Messages.json" \
+            --data-urlencode "To=whatsapp:$RECIPIENT" \
+            --data-urlencode "From=whatsapp:$SENDER" \
+            --data-urlencode "ContentSid=$TEMPLATE"
