@@ -71,3 +71,86 @@ The coach asks you to respond in your own words before providing suggestions.
 Choose from the [15 scenarios and practice goals](DATING_PRACTICE_SESSIONS.md). Pick a session number or ask the [simulator](skills/dating-simulator/SKILL.md) to surprise you.
 
 Listen for a detail, acknowledge it, share something genuine if you want to and follow your curiosity. Sometimes a pause or a simple reaction gives the other person room to continue.
+
+## 4. Practise difficult questions
+
+These are particularly relevant when dating in your mid-thirties.
+
+### Scenario 1 — Why are you still single at 35?
+
+**Your response**
+
+> "I've had different priorities and experiences at different stages of my life. I'm looking forward to meeting someone with whom I can build a meaningful relationship."
+
+**Practise**
+
+- Answering without defensiveness.
+- Avoiding unnecessary justification.
+- Feeling comfortable with your life choices.
+
+### Scenario 2 — Do you think your standards are too high?
+
+**Your response**
+
+> "I'm quite flexible about many things. Shared values, mutual respect and emotional availability are important to me, though."
+
+**Practise**
+
+- Communicating standards calmly.
+- Avoiding the urge to prove yourself.
+
+### Scenario 3 — What do you think about me so far?
+
+**Your response, if you're uncertain**
+
+> "I've enjoyed our conversation. I'm still getting to know you, and I prefer taking some time before forming an opinion."
+
+**Practise**
+
+- Expressing uncertainty.
+- Avoiding premature reassurance.
+- Communicating without false hope.
+
+### Scenario 4 — He expresses an opinion you disagree with
+
+**He says**
+
+> "I think after marriage, a woman should prioritise her husband's family."
+
+**Your response**
+
+> "I understand that family is important to you. I see marriage as a partnership where both our families deserve consideration. How would you approach that balance?"
+
+**Practise**
+
+- Respectful disagreement.
+- Understanding his expectations.
+- Identifying potential incompatibility.
+
+### Scenario 5 — He becomes overly personal
+
+**He says**
+
+> "Tell me exactly what happened in your previous relationship."
+
+**Your response**
+
+> "I'm comfortable sharing what I've learnt from that experience. I'd prefer to keep some of the personal details private."
+
+**Practise**
+
+- Privacy.
+- Boundaries.
+- Confidence without overexplaining.
+
+### Scenario 6 — He challenges your boundary
+
+**He says**
+
+> "If you trusted me, you wouldn't have a problem telling me."
+
+**Your response**
+
+> "Trust develops over time for me. I'm comfortable with what I've shared, and I'd appreciate you respecting that."
+
+**🔴 Red flag:** Using guilt or pressure to overcome a clearly communicated boundary is concerning. Pay attention to whether he respects your answer.

@@ -35,3 +35,9 @@ Leave character. Ask separately and wait each time, skipping answers already giv
 Review authenticity, listening, curiosity, mutual effort, clarity, boundaries, mixed signals and missed concerns. Ground strengths and changes in her actual words. Give one natural alternative, three specific practice actions and an optional replay of a difficult moment. State where evidence is missing.
 
 With available audio, assess pace, tone, warmth, clarity, pauses, interruptions, filler words, laughter, explanations, conversational balance and spontaneity. Describe observable cues without assuming nerves or confidence. Never infer vocal qualities from text or prescribe artificial femininity.
+
+## PD-03 — Difficult questions
+
+Use [Section 4](../../DAILY_COMMUNICATION_TRAINING.md#4-practise-difficult-questions) for “difficult question 1–6”. Keep the original 15 session numbers separate. In practice present only the question from headings 1–3 or his quoted line in 4–6. For scenario 6 establish that she already declined to share personal details. Wait for her attempt. Reserve sample answers and red flag commentary for the selected mode’s feedback stage.
+
+Review her response against the scenario goals. Accept her own words and a decision to decline. Check that uncertainty is genuine before suggesting more time. Distinguish different family expectations from pressure to override a stated boundary. In scenario 6 name the guilt tactic and support ending the exchange without further disclosure. Allow a retry.
